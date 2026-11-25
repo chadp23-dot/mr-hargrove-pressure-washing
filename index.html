@@ -78,6 +78,11 @@ section{scroll-margin-top:84px;padding:64px 20px}
   font-size:14px;padding:10px 16px;min-height:44px;display:inline-flex;align-items:center;
   border-radius:6px;
 }
+.topnav .navtext{
+  background:var(--aqua);color:#001219;text-decoration:none;font-weight:800;
+  font-size:14px;padding:10px 16px;min-height:44px;display:inline-flex;align-items:center;
+  border-radius:6px;
+}
 
 /* Hero */
 .hero{
@@ -104,13 +109,15 @@ section{scroll-margin-top:84px;padding:64px 20px}
   padding:14px 30px;border-radius:8px;text-decoration:none;font-weight:800;font-size:17px;
 }
 .btn-call{background:var(--yellow);color:#111}
+.btn-text{background:var(--aqua);color:#001219}
 .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:2px solid #fff}
 .hero .proof{margin-top:26px;font-size:14px;font-weight:700;letter-spacing:.08em;color:#fff;text-transform:uppercase}
 .hero .proof b{color:var(--yellow)}
 
-/* Strip */
-.strip{background:var(--aqua);color:#001219;padding:16px 20px}
-.strip p{font-family:"Archivo Black",Arial,sans-serif;font-size:clamp(15px,3.6vw,22px);letter-spacing:.06em;text-transform:uppercase}
+/* Strip — static centered badge, not a full-width banner */
+.strip{background:var(--paper);color:#001219;padding:28px 20px 4px;display:flex;justify-content:center;align-items:center;text-align:center}
+.strip p{font-family:"Archivo Black",Arial,sans-serif;font-size:clamp(14px,3.2vw,19px);letter-spacing:.05em;text-transform:uppercase;background:var(--aqua);color:#001219;display:inline-block;max-width:680px;width:auto;margin:0 auto;padding:13px 24px;border-radius:999px;line-height:1.35;text-align:center;box-shadow:var(--shadow)}
+@media(max-width:480px){.strip{padding:22px 16px 0}.strip p{max-width:92vw;padding:12px 18px;border-radius:20px}}
 
 /* Notice / question */
 .notice{background:var(--paper)}
@@ -211,6 +218,9 @@ section{scroll-margin-top:84px;padding:64px 20px}
   background:#111;color:#fff;text-decoration:none;font-family:"Archivo Black",Arial,sans-serif;
   font-size:clamp(20px,5vw,30px);padding:16px 34px;border-radius:10px;margin-top:30px;letter-spacing:.03em;
 }
+.cta .fbmsg{display:inline-flex;align-items:center;justify-content:center;min-height:56px;background:#fff;color:#111;text-decoration:none;font-weight:800;font-size:16px;padding:14px 26px;border-radius:10px;margin-top:14px;border:2px solid #111}
+.cta .fbfind{margin-top:16px;font-weight:700;font-size:16px}
+.cta .fbfind a{color:#111;font-weight:800;text-decoration:underline}
 .cta .area{margin-top:18px;font-weight:800;letter-spacing:.1em;font-size:13px;text-transform:uppercase}
 
 footer{background:#111;color:#b9ccd2;padding:36px 20px 90px;text-align:center}
@@ -252,6 +262,7 @@ footer p{font-size:14px;margin-top:6px}
     <a href="#why">Why Us</a>
   </nav>
   <a class="navcall" href="tel:+12522040122">Call 252-204-0122</a>
+  <a class="navtext" href="sms:+12522040122">Text</a>
 </header>
 
 <!-- HERO / NOTICE -->
@@ -263,6 +274,7 @@ footer p{font-size:14px;margin-top:6px}
     <p class="sub">Pressure washing and car detailing, done at your place. Clean spaces. Shiny rides. Quality you can see.</p>
     <div class="btnrow">
       <a class="btn btn-call" href="tel:+12522040122">Call 252-204-0122</a>
+      <a class="btn btn-text" href="sms:+12522040122">Text</a>
       <a class="btn btn-ghost" href="#detailing">See Detail Prices</a>
     </div>
     <p class="proof">Mobile Service <b>&bull;</b> Insured <b>&bull;</b> Satisfaction Guaranteed</p>
@@ -414,7 +426,7 @@ footer p{font-size:14px;margin-top:6px}
       <div class="w"><strong>Mobile Service</strong><p>The work comes to you. Your driveway, your home, your schedule. No drop offs, no waiting rooms.</p></div>
       <div class="w"><strong>Reliable And Insured</strong><p>Reliable and insured pressure washing and car detailing, right here in the Henderson area.</p></div>
       <div class="w"><strong>Satisfaction Guaranteed</strong><p>The job is not done until it looks right. Quality you can see is the whole promise.</p></div>
-      <div class="w"><strong>Henderson Local</strong><p>Serving Henderson, NC and the surrounding areas, with mobile service that comes to you.</p></div>
+      <div class="w"><strong>Henderson Local</strong><p>Serving Henderson, NC and the surrounding areas, with mobile service that comes to you.</p><p style="margin-top:10px">Find us on Facebook: <a href="https://facebook.com/joe.hargrove.7" target="_blank" rel="noopener" style="color:var(--yellow);font-weight:800">Joe Hargrove</a></p></div>
     </div>
   </div>
 </section>
@@ -424,7 +436,9 @@ footer p{font-size:14px;margin-top:6px}
   <div class="wrap">
     <h2>Get Your Free Quote.</h2>
     <p>One call. Tell Mr. Hargrove what needs to shine, the house, the driveway, the car, or all of it, and get your free quote.</p>
-    <a class="bigcall" href="tel:+12522040122">Call 252-204-0122</a>
+    <a class="bigcall" href="tel:+12522040122">Call 252-204-0122</a><br>
+    <a class="fbmsg" href="https://facebook.com/joe.hargrove.7" target="_blank" rel="noopener">Message on Facebook for a free quote</a>
+    <p class="fbfind">Find us on Facebook: <a href="https://facebook.com/joe.hargrove.7" target="_blank" rel="noopener">Joe Hargrove</a></p>
     <p class="area">Henderson, NC and Surrounding Areas &bull; Mobile Service Available</p>
   </div>
 </section>
@@ -432,6 +446,7 @@ footer p{font-size:14px;margin-top:6px}
 <footer>
   <p class="fname">Mr. Hargrove Pressure Washing and Car Detailing</p>
   <a href="tel:+12522040122">252-204-0122</a>
+  <p>Find us on Facebook: <a href="https://facebook.com/joe.hargrove.7" target="_blank" rel="noopener">Joe Hargrove</a></p>
   <p>Clean Spaces. Shiny Rides. Quality You Can See.</p>
   <p>Henderson, NC &bull; Pressure Washing &bull; Car Detailing &bull; Interior and Exterior Cleaning</p>
   <p>Satisfaction Guaranteed</p>
