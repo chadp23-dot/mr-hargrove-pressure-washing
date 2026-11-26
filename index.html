@@ -95,6 +95,29 @@ section{scroll-margin-top:84px;padding:64px 20px}
   border-radius:6px;
 }
 
+/* Phone header: stack into three centered rows (title / links / Call + Text) */
+@media (max-width:760px){
+  .topnav{
+    flex-wrap:wrap;justify-content:center;align-items:center;
+    gap:6px 10px;padding:10px 10px 12px;
+  }
+  .topnav .brand{
+    order:1;flex:1 1 100%;width:100%;
+    justify-content:center;text-align:center;
+    font-size:min(14px,4vw);letter-spacing:.02em;
+    white-space:nowrap;min-height:32px;padding:4px 2px;
+  }
+  .topnav nav{
+    order:2;flex:1 1 100%;width:100%;
+    justify-content:center;gap:2px 6px;
+  }
+  .topnav nav a{padding:6px 10px;min-height:36px}
+  .topnav .navcall{order:3}
+  .topnav .navtext{order:4}
+  .topnav .navcall,.topnav .navtext{justify-content:center;text-align:center}
+  section{scroll-margin-top:168px}
+}
+
 /* Buttons + repeated CTA band */
 .btnrow{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
 .btn{
