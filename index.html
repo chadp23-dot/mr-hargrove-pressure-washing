@@ -270,13 +270,7 @@ footer a{color:var(--yellow);font-weight:800;text-decoration:none;display:inline
 footer p{font-size:14px;margin-top:6px;text-align:center;margin-left:auto;margin-right:auto;max-width:760px}
 
 /* Back to top, pure CSS anchor */
-.totop{
-  position:fixed;right:16px;bottom:16px;z-index:900;
-  background:var(--aqua);color:#001219;text-decoration:none;font-weight:800;
-  width:52px;height:52px;min-height:52px;border-radius:50%;
-  display:flex;align-items:center;justify-content:center;font-size:22px;
-  box-shadow:var(--shadow);border:2px solid #fff;
-}
+
 
 /* CSS only lightbox using :target */
 .lightbox{
@@ -294,7 +288,7 @@ footer p{font-size:14px;margin-top:6px;text-align:center;margin-left:auto;margin
 .sig-backtop:hover{background:#ccab08;}
 .sig-booknow{position:fixed; left:0; top:50%; transform:translateY(-50%); z-index:55; background:#ffd60a; color:#111111; text-decoration:none; font-weight:800; writing-mode:vertical-rl; font-family:"Barlow Condensed",sans-serif; letter-spacing:.08em; text-transform:uppercase; font-size:14px; padding:14px 6px; border-radius:0 10px 10px 0; box-shadow:3px 4px 14px rgba(7,30,66,.35); display:inline-flex; align-items:center; justify-content:center; width:30px; min-height:104px;}
 .sig-booknow:hover{background:#ccab08;}
-.sig-tab-arrow{flex:none; width:15px; height:15px; margin-top:7px;}
+.sig-tab-arrow{flex:none; width:15px; height:15px; margin-top:7px;}.sig-backtop .sig-tab-arrow{margin-top:0;margin-bottom:7px;}
 @media (max-width:900px){ .sig-booknow,.sig-backtop{width:26px; font-size:12px; min-height:92px; padding:12px 4px;} }
 </style>
 </head>
@@ -537,7 +531,7 @@ footer p{font-size:14px;margin-top:6px;text-align:center;margin-left:auto;margin
   <p>Covered by the Shine Back Guarantee.</p>
 </footer>
 
-<a class="totop" href="#top" aria-label="Back to top">&#8593;</a>
+
 
 <!-- Full screen photos, CSS only. Tap any photo to open it full screen, tap Close to return. -->
 <div class="lightbox" id="lb-beforeafter">
@@ -577,6 +571,6 @@ footer p{font-size:14px;margin-top:6px;text-align:center;margin-left:auto;margin
 </div>
 
 <a class="sig-booknow" href="#offer" aria-label="Book now, jump to the booking section">Book Now <svg class="sig-tab-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 14l7 7 7-7"/></svg></a>
-<a class="sig-backtop" href="#top" aria-label="Back to top">Back To Top <svg class="sig-tab-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3"/><path d="M5 10l7-7 7 7"/></svg></a>
+<a class="sig-backtop" href="#top" aria-label="Back to top"><svg class="sig-tab-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3"/><path d="M5 10l7-7 7 7"/></svg>Back To Top</a>
 </body>
 </html>
